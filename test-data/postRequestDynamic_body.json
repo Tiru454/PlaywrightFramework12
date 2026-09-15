@@ -1,0 +1,13 @@
+{
+
+            "firstname": {0},
+            "lastname": {1},
+            "totalprice": 1000,
+            "depositpaid": true,
+            "bookingdates": {
+                "checkin": checkInDate,
+                "checkout": checkOutDate
+            },
+            "additionalneeds": {2}
+
+        }
