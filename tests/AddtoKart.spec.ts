@@ -22,7 +22,7 @@ test("Add to Kart", async({loginpage})=>{
     await loginpage.page.getByRole('link', { name: 'Desktops' }).click();
     //await expect(loginpage.page).toHaveURL("https://demowebshop.tricentis.com/computers");
     const itembox = await loginpage.page.locator('div[class="item-box"]');
-    console.log(await itembox.count());
+  //  console.log(await itembox.count());
 
     const title=await loginpage.page.locator('h2[class="product-title"]').allTextContents();
     console.log(title);
@@ -32,7 +32,7 @@ test("Add to Kart", async({loginpage})=>{
 
     for(let i=0;i<await itembox.count();i++){
         console.log(`Product: ${titletext[i]} Price: ${price[i]}`);
-        if(price[i] === "1200.00"){
+        if(price[i] === "1200"){
             console.log(`Found product: ${titletext[i]} with price: ${price[i]}`);
             await loginpage.page.locator('input[value="Add to cart"]').nth(i).click();
             await loginpage.page.waitForTimeout(2000);
